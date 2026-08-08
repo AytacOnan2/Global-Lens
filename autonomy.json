@@ -1,0 +1,200 @@
+{
+    "Гренландия": {
+        "gdp": 3327000000,
+        "population": 56800,
+        "parent_country": "Дания",
+        "birth_rate": 13.0,
+        "resource_index": 3,
+        "continent": "Северная Америка",
+        "flag": "🇬🇱"
+    },
+    "Якутия": {
+        "gdp": 28500000000,
+        "population": 1000000,
+        "parent_country": "Россия",
+        "birth_rate": 11.9,
+        "resource_index": 1,
+        "continent": "Азия",
+        "flag": "🇷🇺"
+    },
+    "Коми": {
+        "gdp": 12100000000,
+        "population": 720000,
+        "parent_country": "Россия",
+        "birth_rate": 8.5,
+        "resource_index": 2,
+        "continent": "Европа",
+        "flag": "🇷🇺"
+    },
+    "Чукотка": {
+        "gdp": 1850000000,
+        "population": 47500,
+        "parent_country": "Россия",
+        "birth_rate": 10.5,
+        "resource_index": 3,
+        "continent": "Азия",
+        "flag": "🇷🇺"
+    },
+    "Тибет": {
+        "gdp": 35000000000,
+        "population": 3660000,
+        "parent_country": "КНР",
+        "birth_rate": 14.2,
+        "resource_index": 4,
+        "continent": "Азия",
+        "flag": "🇨🇳"
+    },
+    "Синьцзян": {
+        "gdp": 270000000000,
+        "population": 25850000,
+        "parent_country": "КНР",
+        "birth_rate": 8.1,
+        "resource_index": 2,
+        "continent": "Азия",
+        "flag": "🇨🇳"
+    },
+    "Гагаузия": {
+        "gdp": 350000000,
+        "population": 134000,
+        "parent_country": "Молдова",
+        "birth_rate": 9.5,
+        "resource_index": 6,
+        "continent": "Европа",
+        "flag": "🇲🇩"
+    },
+    "Норфолк": {
+        "gdp": 9500000,
+        "population": 2200,
+        "parent_country": "Австралия",
+        "birth_rate": 10.0,
+        "resource_index": 7,
+        "continent": "Австралия и Океания",
+        "flag": "🇳🇫"
+    },
+    "Курдистан": {
+        "gdp": 28000000000,
+        "population": 6200000,
+        "parent_country": "Ирак",
+        "birth_rate": 22.5,
+        "resource_index": 3,
+        "continent": "Азия",
+        "flag": "🇮🇶"
+    },
+    "Каталония": {
+        "gdp": 285000000000,
+        "population": 8000000,
+        "parent_country": "Испания",
+        "birth_rate": 7.5,
+        "resource_index": 5,
+        "continent": "Европа",
+        "flag": "🇪🇸"
+    },
+    "Чечня": {
+        "gdp": 4100000000,
+        "population": 1550000,
+        "parent_country": "Россия",
+        "birth_rate": 18.2,
+        "resource_index": 4,
+        "continent": "Европа",
+        "flag": "🇷🇺"
+    },
+    "Республика Сербская": {
+        "gdp": 7500000000,
+        "population": 1120000,
+        "parent_country": "Босния и Герцеговина",
+        "birth_rate": 8.1,
+        "resource_index": 4,
+        "continent": "Европа",
+        "flag": "🇧🇦"
+    },
+    "Шотландия": {
+        "gdp": 215000000000,
+        "population": 5450000,
+        "parent_country": "Великобритания",
+        "birth_rate": 8.5,
+        "resource_index": 3,
+        "continent": "Европа",
+        "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"
+    },
+    "Квебек": {
+        "gdp": 380000000000,
+        "population": 8700000,
+        "parent_country": "Канада",
+        "birth_rate": 9.5,
+        "resource_index": 2,
+        "continent": "Северная Америка",
+        "flag": "🇨🇦"
+    },
+    "Каракалпакстан": {
+        "gdp": 2800000000,
+        "population": 1950000,
+        "parent_country": "Узбекистан",
+        "birth_rate": 20.1,
+        "resource_index": 4,
+        "continent": "Азия",
+        "flag": "🇺🇿"
+    },
+    "Фарерские острова": {
+        "gdp": 3500000000,
+        "population": 54500,
+        "parent_country": "Дания",
+        "birth_rate": 14.1,
+        "resource_index": 5,
+        "continent": "Европа",
+        "flag": "🇫🇴"
+    },
+    "Нахичевань": {
+        "gdp": 1700000000,
+        "population": 465000,
+        "parent_country": "Азербайджан",
+        "birth_rate": 14.5,
+        "resource_index": 5,
+        "continent": "Азия",
+        "flag": "🇦🇿"
+    },
+    "Горный Бадахшан": {
+        "gdp": 220000000,
+        "population": 235000,
+        "parent_country": "Таджикистан",
+        "birth_rate": 21.5,
+        "resource_index": 6,
+        "continent": "Азия",
+        "flag": "🇹🇯"
+    },
+    "Бангсаморо": {
+        "gdp": 5500000000,
+        "population": 4900000,
+        "parent_country": "Филиппины",
+        "birth_rate": 24.2,
+        "resource_index": 4,
+        "continent": "Азия",
+        "flag": "🇵🇭"
+    },
+    "Аландские острова": {
+        "gdp": 1600000000,
+        "population": 30500,
+        "parent_country": "Финляндия",
+        "birth_rate": 9.2,
+        "resource_index": 6,
+        "continent": "Европа",
+        "flag": "🇦🇽"
+    },
+    "Гонконг": {
+        "gdp": 385000000000,
+        "population": 7400000,
+        "parent_country": "КНР",
+        "birth_rate": 7.0,
+        "resource_index": 7,
+        "continent": "Азия",
+        "flag": "🇭🇰"
+    },
+    "Пуэрто-Рико": {
+        "gdp": 118000000000,
+        "population": 3200000,
+        "parent_country": "США",
+        "birth_rate": 8.0,
+        "resource_index": 6,
+        "continent": "Северная Америка",
+        "flag": "🇵🇷"
+    }
+}
